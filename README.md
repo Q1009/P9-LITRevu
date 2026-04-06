@@ -35,7 +35,7 @@ A Django-based web application for literary reviews. LITRevu lets users request 
 
 ```bash
 git clone https://github.com/Q1009/P9-LITRevu.git
-cd P9\ -\ LITRevu
+cd P9-LITRevu
 ```
 
 ### 2. Create and activate the virtual environment
